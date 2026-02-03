@@ -1,0 +1,13 @@
+# Framework Web
+dash==2.14.1
+dash-bootstrap-components==1.5.0
+
+# Manipulation de données
+pandas==2.0.3
+numpy==1.24.3
+
+# Visualisation
+plotly==5.18.0
+
+# Utilitaires
+python-dateutil
